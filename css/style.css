@@ -29,6 +29,7 @@ margin: 50px;
 
 #hero-section {
     font-family: var(--font-family);
+    padding: 3rem;
 }
 
 #hero-title {
@@ -41,6 +42,14 @@ display: flex;
 flex-direction: row;
 justify-content: center;
 gap: 3rem;
+}
+
+#watch-facts {
+  background-color: #dff5ff;
+  border: 3px solid #79c9e8;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 15px;
 }
 
 .produkt{
@@ -88,7 +97,8 @@ gap: 3rem;
     border-radius: 20px;
     border: 1px solid var(--secondary-color);
     justify-content: center;
-    text-decoration: underline;
+  
+    cursor: pointer;
     
 }
 
@@ -103,6 +113,7 @@ gap: 3rem;
     position: relative;
     animation: social-proof 30s linear infinite;
     box-sizing: border-box;
+    
 }
 
 
@@ -164,7 +175,7 @@ gap: 3rem;
     line-height: var(--line-height);
 }
 #app-mockup{
-padding: 50px;
+padding: 3rem;
 }
 
 
