@@ -39,7 +39,8 @@ margin: 50px;
 #produkt-section{
 display: flex;
 flex-direction: row;
-justify-content: space-around;
+justify-content: center;
+gap: 3rem;
 }
 
 .produkt{
@@ -95,19 +96,21 @@ justify-content: space-around;
 .social-proof{
     padding: 50px;
     display: flex;
-    justify-content: space-between;
-    gap: 30px;
-    width: max-content;
+    justify-content: center;
+    gap: 3rem;
+    width:max-content;
+    height: 400px;
     position: relative;
-    animation: social-proof 20s linear infinite;
+    animation: social-proof 30s linear infinite;
     box-sizing: border-box;
 }
 
 
 
 @keyframes social-proof {
-    0% { transform: translateX(-1200px); }
-    100% { transform: translateX(500px); }
+    0% { transform: translateX(1200px); }
+    100% { transform: translateX(-2400px); }
+    
 }
 
 
@@ -164,7 +167,5 @@ justify-content: space-around;
 padding: 50px;
 }
 
-footer{
 
-}
 
