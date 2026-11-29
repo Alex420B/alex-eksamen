@@ -44,7 +44,7 @@ justify-content: center;
 gap: 3rem;
 }
 
-#watch-facts {
+.watch-facts-hidden {
   background-color: #dff5ff;
   border: 3px solid #79c9e8;
   border-radius: 20px;
