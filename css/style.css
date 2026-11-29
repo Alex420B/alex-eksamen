@@ -44,12 +44,8 @@ justify-content: center;
 gap: 3rem;
 }
 
-.watch-facts-hidden {
-  background-color: #dff5ff;
-  border: 3px solid #79c9e8;
-  border-radius: 20px;
-  padding: 20px;
-  margin-top: 15px;
+.hidden{
+    display: none;
 }
 
 .produkt{

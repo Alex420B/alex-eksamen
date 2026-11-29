@@ -1,17 +1,21 @@
 "use strict";
 
-const watchDetails = {
+const watchDetailsHidden = document.querySelector ('.produkt-se-mere');
+const købKnap = document.querySelector ('.Køb-CTA');
 
-"core-black":{
-    name: "Graphite black",
-    info: "PULSE CORE kommer med en masse funktioner som gør at den er den ideelle løsning til træning, studie og arbejdet.",
-    egenskaber: "Præcise målinger. Lang batteritid. Komfortabel pasform. Stilrent design. Brugervenlig app. Automatisk registrering af aktiviteter.",
-    farve: "black"
-}
+const forside = document.querySelector ('.produkt');
+const bagside = document.querySelector ('.watch-facts');
 
 
+watchDetailsHidden.addEventListener('click', () => {
+    forside.classList.add('hidden');
+    bagside.classList.remove('hidden');
+});
 
-};
+købKnap.addEventListener('click', () => {
+bagside.classList.add('hidden');
+forside.classList.remove('hidden');
+});
 
-function flipWatch(clickedWatch)
+
 
