@@ -97,8 +97,21 @@ justify-content: space-around;
     display: flex;
     justify-content: space-between;
     gap: 30px;
-    width: 410px;
+    width: max-content;
+    position: relative;
+    animation: social-proof 20s linear infinite;
+    box-sizing: border-box;
 }
+
+
+
+@keyframes social-proof {
+    0% { transform: translateX(-1200px); }
+    100% { transform: translateX(500px); }
+}
+
+
+    
 .trust-card {
     width: 410px;
     
@@ -148,7 +161,7 @@ justify-content: space-around;
     line-height: var(--line-height);
 }
 #app-mockup{
-
+padding: 50px;
 }
 
 footer{
