@@ -28,11 +28,12 @@ margin: 50px;
 }
 
 #hero-section {
-font-family: 
+    font-family: var(--font-family);
 }
 
 #hero-title {
-
+    font-size: var(--font-size-1);
+    line-height: var(--line-height);
 }
 
 #produkt-section{
@@ -96,10 +97,11 @@ justify-content: space-around;
     display: flex;
     justify-content: space-between;
     gap: 30px;
+    width: 410px;
 }
 .trust-card {
-    width: 360px;
-    max-width: 100%;
+    width: 410px;
+    
     padding: 1px 20px 20px 20px;
     border-radius: 20px;
     background: #ffffff;
