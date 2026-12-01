@@ -4,16 +4,19 @@ const ure = [
     {
         name: "Graphite black",
         info: "PULSE CORE kommer med en masse funktioner som gør at den er den ideelle løsning til træning, studie og arbejdet.",
+        pris: 1299,
         egenskaber: ["Præcise målinger", "Lang batteritid", "Komfortabel pasform", "Stilrent design", "Brugervenlig app", "Automatisk registrering af aktiviteter"]
     },
     {
         name: "Forest green",
         info: "PULSE CORE kommer med en masse funktioner som gør at den er den ideelle løsning til træning, studie og arbejdet.",
+        pris: 1299,
         egenskaber: ["Præcise målinger", "Lang batteritid", "Komfortabel pasform", "Stilrent design", "Brugervenlig app", "Automatisk registrering af aktiviteter"]
     },
     {
         name: "Steel grey",
         info: "PULSE CORE kommer med en masse funktioner som gør at den er den ideelle løsning til træning, studie og arbejdet.",
+        pris: 1299,
         egenskaber: ["Præcise målinger", "Lang batteritid", "Komfortabel pasform", "Stilrent design", "Brugervenlig app", "Automatisk registrering af aktiviteter"]
     }
 ];
