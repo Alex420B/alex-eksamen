@@ -3,7 +3,7 @@
 const watchDetailsHidden = document.querySelector ('.produkt-se-mere');
 const købKnap = document.querySelector ('.Køb-CTA');
 
-const forside = document.querySelector ('.produkt');
+const forside = document.querySelector ('.produkt-forside');
 const bagside = document.querySelector ('.watch-facts');
 
 
