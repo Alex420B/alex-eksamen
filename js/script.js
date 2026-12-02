@@ -33,7 +33,7 @@ const forside = document.querySelectorAll ('.produkt-forside');
 const bagside = document.querySelectorAll ('.watch-facts');
 
 
-function updateUre(ur) {
+function updateUre(ur, index) {
     watchName[index].textContent = ur.name;
     watchInfo[index].textContent = ur.info;
     watchPrice[index].textContent = `Pris: ${ur.pris} DKK`;
@@ -41,7 +41,7 @@ function updateUre(ur) {
     ur.egenskaber.forEach(feature => {
         const li = document.createElement('li');
         li.textContent = feature;
-        watchFeatures.appendChild(li);
+        watchFeatures[index].appendChild(li);
     });
 
 }
@@ -49,7 +49,7 @@ function updateUre(ur) {
 seMereButtons.forEach((button, index) => {
     button.addEventListener('click', () =>{
          
-        updateUre(ure [index]);
+        updateUre(ure[index], index);
         forside[index].classList.add('hidden');
         bagside[index].classList.remove('hidden');
     });
