@@ -21,23 +21,44 @@ const ure = [
     }
 ];
 
-const watchDetailsHidden = document.querySelector ('.produkt-se-mere');
-const købKnap = document.querySelector ('.Køb-CTA');
-
-const forside = document.querySelector ('.produkt-forside');
-const bagside = document.querySelector ('.watch-facts');
 
 
-watchDetailsHidden.addEventListener('click', () => {
-    forside.classList.add('hidden');
-    bagside.classList.remove('hidden');
+const watchName = document.querySelectorAll('.watch-name');
+const watchInfo = document.querySelectorAll('.watch-info');
+const watchPrice = document.querySelectorAll('.watch-price');
+const watchFeatures = document.querySelectorAll('.watch-features');
+const seMereButtons = document.querySelectorAll('.produkt-se-mere');
+const købKnap = document.querySelectorAll ('.Køb-CTA');
+const forside = document.querySelectorAll ('.produkt-forside');
+const bagside = document.querySelectorAll ('.watch-facts');
+
+
+function updateUre(ur) {
+    watchName[index].textContent = ur.name;
+    watchInfo[index].textContent = ur.info;
+    watchPrice[index].textContent = `Pris: ${ur.pris} DKK`;
+    watchFeatures[index].innerHTML = '';
+    ur.egenskaber.forEach(feature => {
+        const li = document.createElement('li');
+        li.textContent = feature;
+        watchFeatures.appendChild(li);
+    });
+
+}
+
+seMereButtons.forEach((button, index) => {
+    button.addEventListener('click', () =>{
+         
+        updateUre(ure [index]);
+        forside[index].classList.add('hidden');
+        bagside[index].classList.remove('hidden');
+    });
 });
 
-købKnap.addEventListener('click', () => {
-bagside.classList.add('hidden');
-forside.classList.remove('hidden');
+købKnap.forEach((button, index) => {
+    button.addEventListener('click', () =>{
+        bagside[index].classList.add('hidden');
+        forside[index].classList.remove('hidden');
+    });
 });
-
-
-
 

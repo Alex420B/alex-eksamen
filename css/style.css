@@ -60,8 +60,25 @@ gap: 3rem;
     align-items: center;
     gap: 30.254px;
     border-radius: 20px;
-    border: 1px solid var(--secondary-color);
+    font-family: var(--font-family);
+    font-size: var(--font-size-3);
+    text-align: center;
     padding: 0 33px 20px 33px;
+}
+.Køb-CTA{
+    display: flex;
+    font-family: var(--secondary-font-family);
+    font-size: var(--font-size-1);
+    line-height: var(--line-height);
+    text-align: center;
+    padding: 20px;
+    background-color: var(--tertiary-color);
+    border-radius: 20px;
+    border: 1px solid var(--secondary-color);
+    justify-content: center;
+  
+    cursor: pointer;
+    
 }
 .hidden{
     display: none;
