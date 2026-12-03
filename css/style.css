@@ -25,6 +25,9 @@ body {
 
 header {
 margin: 50px;
+
+display: flex;
+justify-content: space-around;
 }
 
 #hero-section {
@@ -61,7 +64,6 @@ gap: 3rem;
     align-items: center;
     gap: 30.254px;
     border-radius: 20px;
-    border: 1px solid var(--secondary-color);
     padding: 0 33px 20px 33px;
 }
 
@@ -86,7 +88,7 @@ gap: 3rem;
     padding: 20px;
     background-color: var(--tertiary-color);
     border-radius: 20px;
-    border: 1px solid var(--secondary-color);
+    
     justify-content: center;
   
     cursor: pointer;
@@ -146,7 +148,11 @@ gap: 3rem;
     
 }
 
-
+.social-proof-container{
+    overflow: hidden;
+    width: 100%;
+   
+}
 .social-proof{
     padding: 50px;
     display: flex;
@@ -156,7 +162,7 @@ gap: 3rem;
     height: 400px;
     position: relative;
     animation: social-proof 30s linear infinite;
-    box-sizing: border-box;
+  
     
 }
 
