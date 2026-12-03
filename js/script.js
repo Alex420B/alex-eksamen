@@ -28,7 +28,7 @@ const watchInfo = document.querySelectorAll('.watch-info');
 const watchPrice = document.querySelectorAll('.watch-price');
 const watchFeatures = document.querySelectorAll('.watch-features');
 const seMereButtons = document.querySelectorAll('.produkt-se-mere');
-const købKnap = document.querySelectorAll ('.Køb-CTA');
+const købKnap = document.querySelectorAll('.watch-facts .Køb-CTA');
 const forside = document.querySelectorAll ('.produkt-forside');
 const bagside = document.querySelectorAll ('.watch-facts');
 

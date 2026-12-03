@@ -36,10 +36,16 @@ margin: 50px;
     font-size: var(--font-size-1);
     line-height: var(--line-height);
     position: absolute;
-    top: 40rem;
+    top: 666px;
     left:150px;
     display: block;
     color: white;
+}
+
+#hero-button {
+    position: absolute;
+    top: 950px;
+    left: 250px;
 }
 
 #produkt-section{
@@ -227,6 +233,12 @@ padding: 3rem;
     width: 375px;
     color: white;
     text-align: center;
+}
+
+#app-mockup-button {
+    position: relative;
+    bottom: 355px;
+    left: 67%;
 }
 
 
