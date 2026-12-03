@@ -224,27 +224,34 @@ gap: 3rem;
 .trust-beskrivelse {
     line-height: var(--line-height);
 }
-#app-mockup{
-padding: 3rem;
+#app-mockup {
+    position: relative;
+    width: 100%;
+    padding: 0;
 }
 
-#app-mockup-text{
-   font-family: var(--font-family);
+#app-mockup-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#app-mockup-text {
+    position: absolute;
+    top: 67%;
+    left: 7%;
+    width: 38%;
+    font-family: var(--font-family);
     font-size: var(--font-size-2);
     line-height: var(--line-height);
-    position:relative;
-    bottom: 300px;
-    left: 200px;
-    display: block;
-    width: 375px;
     color: white;
     text-align: center;
 }
 
 #app-mockup-button {
-    position: relative;
-    bottom: 355px;
-    left: 67%;
+    position: absolute;
+    bottom: 10%;
+    left: 65%;
 }
 
 footer{
